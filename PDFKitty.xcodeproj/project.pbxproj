@@ -29,20 +29,34 @@
 		A5202F772EBC6A33009DA268 /* PDFKittyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PDFKittyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A5202FE12EBC9B2E009DA268 /* Exceptions for "PDFKitty" folder in "PDFKitty" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Data/CoreData/Model.xcdatamodeld,
+			);
+			target = A5202F572EBC6A30009DA268 /* PDFKitty */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		A5202FE22EBC9B2E009DA268 /* Exceptions for "PDFKitty" folder in "Compile Sources" phase from "PDFKitty" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = A5202F542EBC6A30009DA268 /* Sources */;
+			membershipExceptions = (
+				Data/CoreData/Model.xcdatamodeld,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A5202F5A2EBC6A30009DA268 /* PDFKitty */ = {
+		A5202FD32EBC9B25009DA268 /* PDFKitty */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A5202FE12EBC9B2E009DA268 /* Exceptions for "PDFKitty" folder in "PDFKitty" target */,
+				A5202FE22EBC9B2E009DA268 /* Exceptions for "PDFKitty" folder in "Compile Sources" phase from "PDFKitty" target */,
+			);
 			path = PDFKitty;
-			sourceTree = "<group>";
-		};
-		A5202F702EBC6A33009DA268 /* PDFKittyTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PDFKittyTests;
-			sourceTree = "<group>";
-		};
-		A5202F7A2EBC6A33009DA268 /* PDFKittyUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PDFKittyUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +89,7 @@
 		A5202F4F2EBC6A30009DA268 = {
 			isa = PBXGroup;
 			children = (
-				A5202F5A2EBC6A30009DA268 /* PDFKitty */,
-				A5202F702EBC6A33009DA268 /* PDFKittyTests */,
-				A5202F7A2EBC6A33009DA268 /* PDFKittyUITests */,
+				A5202FD32EBC9B25009DA268 /* PDFKitty */,
 				A5202F592EBC6A30009DA268 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -108,7 +120,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A5202F5A2EBC6A30009DA268 /* PDFKitty */,
+				A5202FD32EBC9B25009DA268 /* PDFKitty */,
 			);
 			name = PDFKitty;
 			packageProductDependencies = (
@@ -130,9 +142,6 @@
 			dependencies = (
 				A5202F6F2EBC6A33009DA268 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				A5202F702EBC6A33009DA268 /* PDFKittyTests */,
-			);
 			name = PDFKittyTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +161,6 @@
 			);
 			dependencies = (
 				A5202F792EBC6A33009DA268 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A5202F7A2EBC6A33009DA268 /* PDFKittyUITests */,
 			);
 			name = PDFKittyUITests;
 			packageProductDependencies = (
@@ -321,7 +327,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -378,7 +384,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -395,7 +401,6 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"PDFKitty/Preview Content\"";
 				DEVELOPMENT_TEAM = 3S36T7U72V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -424,7 +429,6 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"PDFKitty/Preview Content\"";
 				DEVELOPMENT_TEAM = 3S36T7U72V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
